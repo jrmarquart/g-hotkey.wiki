@@ -1,7 +1,6 @@
 G-Hotkey support/donations are $5.00 US Dollars and can be purchased through PayPal® (international payments are welcome also).
 
 Pay for support/donations now by using PayPal®:
-
 https://www.paypal.com/webapps/hermes?token=91M206797V198115M&useraction=commit&mfid=1544320149786_3639e999d6c9
 
 Upon payment you will receive full support based on the e-mail account you used to pay with.  Previous users who have purchased G-Hotkey prior to it becoming free are already included in the support plan.  Please always use the first part of your e-mail address (name@dot.com - just the 'name' part) when using the message forum so I can match your name with the e-mail address you purchased support under.
