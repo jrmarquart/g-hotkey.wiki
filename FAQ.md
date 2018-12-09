@@ -6,7 +6,7 @@ Q: How do I E-mail technical support for G-Hotkey?
 
 A: Please use the following links for support:
 
-G-Hotkey Discussion Forum (preferred)
+G-Hotkey Discussion Forum (preferred) - https://www.tapatalk.com/groups/ghotkey/ or in Issues.
 
 E-Mail: jrmarquart@gmail.com
 
