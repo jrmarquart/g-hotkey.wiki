@@ -1,43 +1,6 @@
 Welcome to the g-hotkey wiki!
 
 G-Hotkey Add Name Button
-G-Hotkey Edit Button
-G-Hotkey Delete Button
-G-Hotkey Run Button
-G-Hotkey Notes Button
-G-Hotkey Editor Title Input Box
-G-Hotkey Editor Load Time (secs) Input Box
-G-Hotkey Editor Deactivate Hotkeys Key List Box
-G-Hotkey Editor Location Input Box
-G-Hotkey Editor Surpress Hotkeys Deactivation Check Box
-G-Hotkey Editor Global Hotkeys Check Box
-G-Hotkey Editor On/Off Hotkeys Key List Box
-G-Hotkey Editor Priority List Box
-G-Hotkey Editor Save Game File Location Input Box
-G-Hotkey Editor Save Every (minutes) Input Box
-G-Hotkey Editor Retry Interval (secs) Input Box
-G-Hotkey Editor Play Sound (Quick Save) Icon
-G-Hotkey Editor Hotkey (Quick Save) List Box
-G-Hotkey Editor On/Off QS Key List Box
-G-Hotkey Editor Key Delay (ms) Input Box
-G-Hotkey Editor Key Release Key List Box
-G-Hotkey Editor Notes Button
-G-Hotkey Editor Auto-Notes Check Box
-G-Hotkey Editor Remap Key List Box
-G-Hotkey Editor To (Remap) List Box
-G-Hotkey Editor Key Should Remain Depressed Check Box
-G-Hotkey Editor Rapid Fire Check Box
-G-Hotkey Editor Keys Input Box
-G-Hotkey Editor Special List Box
-G-Hotkey Editor Hotkey List Box
-G-Hotkey Editor Modifier List Box
-G-Hotkey Editor Repeat Input Box
-G-Hotkey Editor Repeat Every (secs) Input Boxes
-G-Hotkey Editor Play Sound (Macro) Icon
-G-Hotkey Known Issues (Important Please Read!)
-
-
-G-Hotkey Add Name Button
 Type in the name of the game you would like to use with G-Hotkey.
 
 Tip: If more than one gamer needs to use G-Hotkey for the same game you may want to name the name of the game prefixed with the users name (John - Pinball).  Do not use the exact name of a game that is already listed in the Current game list.
